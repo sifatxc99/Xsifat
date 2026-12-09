@@ -1,8 +1,8 @@
 {
   "name": "BD-BOT-TEAM",
   "version": "3.0.0",
-  "description": "MIRAI + GoatBot hybrid Messenger bot - runs Mirai AND GoatBot commands/events side by side. Based on Mirai (乛 M𝆠፝֟R ཐི༏ཋྀ JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐).",
-  "main": "Juwel.js",
+  "description": "MIRAI + GoatBot hybrid Messenger bot - runs Mirai AND GoatBot commands/events side by side. Based on Mirai (乛 XR ཐི༏ཋྀ Sifatꜛཐི༏ཋྀ࿐).",
+  "main": "SIFAT.js",
   "engines": {
     "node": "22.x",
     "npm": ">=10.0.0 <13.0.0"
@@ -14,7 +14,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/BD-BOT-TEAM-444/MR-JUWEL.git"
+    "url": "https://github.com/sifatxc99/Xsifat.git"
   },
   "keywords": [
     "bot",
@@ -22,17 +22,17 @@
     "juwelproject",
     "messenger",
     "javascript",
-    "JUWEL",
+    "SIFAT",
     "mirai",
     "goat",
     "goat mirai mix bot"
   ],
-  "author": "乛 M𝆠፝֟R ཐི༏ཋྀ JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐",
+  "author": "乛 X𝆠፝֟R ཐི༏ཋྀ SIFATཐི༏ཋྀ࿐",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/GOAT-MIRAI-MIX/MR-JUWEL/issues"
+    "url": "https://github.com/sifatxc99/Xsifat.git"
   },
-  "homepage": "https://github.com/GOAT-MIRAI-MIX/MR-JUWEL#readme",
+  "homepage": "https://github.com/sifatxc99/Xsifat.git#readme",
   "optionalDependencies": {
     "playwright": "^1.48.0"
   },
