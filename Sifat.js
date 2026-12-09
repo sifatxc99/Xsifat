@@ -1,10 +1,10 @@
-// ★ AUTO COOKIE: Start Command যা-ই হোক (node Juwel.js / npm start), গার্ডিয়ান নিজে চালু হয়ে বটকে চালাবে
-if (!process.env.JUWEL_GUARDED) {
+// ★ AUTO COOKIE: Start Command যা-ই হোক (node Sifat.js / npm start), গার্ডিয়ান নিজে চালু হয়ে বটকে চালাবে
+if (!process.env.SIFAT_GUARDED) {
   let _g = null;
   try { _g = require("./guardian/start.js"); } catch (e) { console.log("[guardian] চালু করা যায়নি, বট সরাসরি চালু হচ্ছে:", e && e.message); }
   if (_g && _g.started) return; // গার্ডিয়ান বট চালিয়ে দিয়েছে; এই প্রসেসে আর কিছু করার নেই
 }
-require("./JuwelKeepalive"); // <-- Keep-alive (Render ঘুমিয়ে যাওয়া ঠেকায়)
+require("./SifatKeepalive"); // <-- Keep-alive (Render ঘুমিয়ে যাওয়া ঠেকায়)
 const { spawn } = require("child_process");
 const path = require("path");
 const BDBotTeam = (() => { try { return require("./BDBotTeam"); } catch (e) { return null; } })();
