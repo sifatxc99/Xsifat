@@ -1,9 +1,9 @@
 /**
- * Credit: 乛 M𝆠፝֟R ཐི༏ཋྀ JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐
+ * Credit: 乛 XR ཐི༏ཋྀ SIFATꜛཐི༏ཋྀ࿐
  *
- * JuwelKeepalive.js — Juwel.js-এর একদম প্রথম লাইনে শুধু এটা যোগ করুন:
+ * SIFATlKeepalive.js — SIFAT.js-এর একদম প্রথম লাইনে শুধু এটা যোগ করুন:
  *
- *     require("./JuwelKeepalive");
+ *     require("./SIFATlKeepalive");
  *
  * কাজ (সব অটো):
  *  - Render-এর PORT-এ ছোট health সার্ভার তোলে
